@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(.venv/bin/python -c \"import pandas as pd; print\\(pd.__version__\\)\")",
+      "Bash(find / -maxdepth 6 -iname \".venv\" -type d)",
+      "Bash(find / -maxdepth 8 -iname \"pandas\" -type d)",
+      "Bash(pacman -Q)",
+      "Bash(/home/endobit/Desktop/Zindi/.venv/bin/python *)"
+    ]
+  }
+}

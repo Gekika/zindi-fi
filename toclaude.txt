@@ -1,0 +1,10 @@
+We're building a portfolio-grade, end-to-end machine learning project for the Zindi "Financial Inclusion in Africa" competition — a binary classification problem predicting whether an individual has a bank account, using survey data from Kenya, Rwanda, Tanzania, and Uganda. This repo will be a teaching reference showing the full ML lifecycle, so documentation quality matters as much as model performance.
+
+Requirements for the whole project:
+
+A single well-structured Jupyter notebook (financial_inclusion.ipynb) with clearly labelled markdown sections for each lifecycle stage: Problem Framing → Data Loading → EDA → Preprocessing & Feature Engineering → Modeling → Evaluation → Submission.
+Every code cell preceded by a markdown cell explaining what we're doing and why.
+Use a proper scikit-learn Pipeline + ColumnTransformer — fit ONLY on training data — to prevent data leakage. Do not fit encoders/scalers on the test set.
+Evaluation metric is the competition's: mean absolute error on the binary prediction, i.e. 1 - accuracy (lower is better).
+Files: Train.csv, Test.csv, SampleSubmission.csv, VariableDefinition.csv are in a data/ folder.
+Don't write everything at once. We'll build section by section. For now, just confirm the project structure and create the repo skeleton (folders, empty notebook with section headers as markdown cells, a README stub, requirements.txt, .gitignore). Wait for my next instruction before writing any analysis code.
